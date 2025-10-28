@@ -1,0 +1,25 @@
+{
+  "name": "bookit-backend",
+  "version": "1.0.0",
+  "description": "BookIt backend using Node.js, Express and MongoDB (Mongoose)",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mohdsohail7/bookit.git"
+  },
+  "author": "Mohd Sohail",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mohdsohail7/bookit/issues"
+  },
+  "homepage": "https://github.com/Mohdsohail7/bookit#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2"
+  }
+}
